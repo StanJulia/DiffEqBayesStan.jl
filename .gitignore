@@ -6,3 +6,6 @@ tmp
 test/tmp
 examples/*/tmp
 examples/*/*/tmp
+
+# macOS Finder files
+.DS_Store
